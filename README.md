@@ -8,7 +8,7 @@ Code for the paper:
 
 The same analysis forms the authors' BSc (Hons) Space Science thesis, *Spatio-Temporal Assessment
 of Climate-Driven Forest Biodiversity Sensitivity in Pakistan Using Sentinel-1 SAR and Sentinel-2
-NDVI Time Series* (Institute of Space Science, University of the Punjab, Lahore, April 2026;
+NDVI Time Series* (Institute of Space Sciences, University of the Punjab, Lahore, April 2026;
 supervisor Dr Khalid Mahmood).
 
 ---
